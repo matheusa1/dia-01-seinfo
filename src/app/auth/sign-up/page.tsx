@@ -4,6 +4,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import SignUpForm from "./components/sign-up-form";
 
 const SignUpPage = () => {
   return (
@@ -15,6 +16,7 @@ const SignUpPage = () => {
             Insira as suas informações para realizar o cadastro
           </CardDescription>
         </CardHeader>
+        <SignUpForm />
       </Card>
     </section>
   );
